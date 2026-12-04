@@ -617,7 +617,7 @@
 				"time": 1796316238
 			},
 			"proof": [
-				"Playing together with his friend [U:1:104304644]"
+				"Playing together with his friend [U:1:104304644], who was a known cheater on Vorobey hackerpolice list."
 			],
 			"steamid": "[U:1:183442670]"
 		},
@@ -1425,6 +1425,19 @@
 				"Silent Aim, ESP & Anti-backstab"
 			],
 			"steamid": "[U:1:422798683]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Kanade",
+				"time": 1796406680
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigga\""
+			],
+			"steamid": "[U:1:423327882]"
 		},
 		{
 			"attributes": [
@@ -6344,6 +6357,19 @@
 				"ESP"
 			],
 			"steamid": "[U:1:1855774407]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Seras Victoria",
+				"time": 1796408720
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:1858385954]"
 		},
 		{
 			"attributes": [
