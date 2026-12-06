@@ -1695,6 +1695,22 @@
 		},
 		{
 			"attributes": [
+				"cheater",
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "lobotimized bot",
+				"time": 1796578531
+			},
+			"proof": [
+				"Silent Aim & ESP",
+				"[auto] automatically marked: Racist | reason: \"desperate nigga\"",
+				"[auto] automatically marked: Racist | reason: \"niggers\""
+			],
+			"steamid": "[U:1:639804523]"
+		},
+		{
+			"attributes": [
 				"suspicious"
 			],
 			"last_seen": {
@@ -1718,14 +1734,16 @@
 		},
 		{
 			"attributes": [
-				"cheater"
+				"cheater",
+				"racist"
 			],
 			"last_seen": {
-				"player_name": "Next Gen AI-Powered Gaming",
-				"time": 1796477818
+				"player_name": "Martini\u2013Henry",
+				"time": 1796564556
 			},
 			"proof": [
-				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+				"[auto] automatically marked: Racist | reason: \"fucking nigger\"",
+				"Silent Aim & ESP"
 			],
 			"steamid": "[U:1:646538825]"
 		},
@@ -3851,6 +3869,19 @@
 		},
 		{
 			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "man in rick owens",
+				"time": 1796563649
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:1053299036]"
+		},
+		{
+			"attributes": [
 				"racist"
 			],
 			"last_seen": {
@@ -4189,14 +4220,16 @@
 				"racist"
 			],
 			"last_seen": {
-				"player_name": "buy me australium pro ks medigu",
-				"time": 1796319264
+				"player_name": "somewhat reliable medic i guess",
+				"time": 1796574358
 			},
 			"proof": [
 				"[auto] automatically marked: Racist | reason: \"NIGGER\"",
 				"[auto] automatically marked: Racist | reason: \"nIGGER\"",
 				"[auto] automatically marked: Racist | reason: \"NIGGER HEPL\"",
-				"[auto] automatically marked: Racist | reason: \"nigger you two MOVE\""
+				"[auto] automatically marked: Racist | reason: \"nigger you two MOVE\"",
+				"[auto] automatically marked: Racist | reason: \"nigga\"",
+				"[auto] automatically marked: Racist | reason: \"nigger\""
 			],
 			"steamid": "[U:1:1101538086]"
 		},
@@ -5996,6 +6029,19 @@
 				"[auto] automatically marked: Racist | reason: \"dumbass nigga i did't tell you\""
 			],
 			"steamid": "[U:1:1692545728]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Rolin",
+				"time": 1796580015
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:1696203068]"
 		},
 		{
 			"attributes": [
