@@ -1738,12 +1738,13 @@
 				"racist"
 			],
 			"last_seen": {
-				"player_name": "Martini\u2013Henry",
-				"time": 1796564556
+				"player_name": "Martini-Henry",
+				"time": 1796730143
 			},
 			"proof": [
 				"[auto] automatically marked: Racist | reason: \"fucking nigger\"",
-				"Silent Aim & ESP"
+				"Silent Aim & ESP",
+				"[auto] automatically marked: Racist | reason: \"no life nigga lmao\""
 			],
 			"steamid": "[U:1:646538825]"
 		},
@@ -3160,6 +3161,19 @@
 				"https://youtu.be/hf1TIfdjnJo?t=650"
 			],
 			"steamid": "[U:1:846398794]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Not_xz",
+				"time": 1796735067
+			},
+			"proof": [
+				"Playing together with a cheater [U:1:1891884927]"
+			],
+			"steamid": "[U:1:848727039]"
 		},
 		{
 			"attributes": [
@@ -6294,6 +6308,19 @@
 				"cheater"
 			],
 			"last_seen": {
+				"player_name": "MoodieMaggie",
+				"time": 1796733247
+			},
+			"proof": [
+				"Silent Aim & ESP"
+			],
+			"steamid": "[U:1:1814701758]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
 				"player_name": "Peachfuzz",
 				"time": 1779991955
 			},
@@ -6474,6 +6501,19 @@
 				"cheater"
 			],
 			"last_seen": {
+				"player_name": "REDD TEAM",
+				"time": 1796730794
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:1859084660]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
 				"player_name": "Earl",
 				"time": 1788096953
 			},
@@ -6553,6 +6593,19 @@
 				"time": 1780581886
 			},
 			"steamid": "[U:1:1887070740]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mr.Roblox",
+				"time": 1796733266
+			},
+			"proof": [
+				"Silent Aim & ESP"
+			],
+			"steamid": "[U:1:1891884927]"
 		},
 		{
 			"attributes": [
