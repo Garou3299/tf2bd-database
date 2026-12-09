@@ -1205,6 +1205,19 @@
 				"racist"
 			],
 			"last_seen": {
+				"player_name": "beluga",
+				"time": 1796836741
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"NIGGER\""
+			],
+			"steamid": "[U:1:355168749]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
 				"player_name": "goon emperor",
 				"time": 1780941000
 			},
@@ -1679,6 +1692,19 @@
 				"[auto] automatically marked: Racist | reason: \"fucking nigger nobody guard the intel\""
 			],
 			"steamid": "[U:1:487915443]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "spy radar",
+				"time": 1796835899
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:633541252]"
 		},
 		{
 			"attributes": [
