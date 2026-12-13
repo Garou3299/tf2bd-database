@@ -250,6 +250,19 @@
 				"suspicious"
 			],
 			"last_seen": {
+				"player_name": "Unico",
+				"time": 1797168933
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:111727295]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
 				"player_name": "LOL ;)",
 				"time": 1790794228
 			},
@@ -1269,10 +1282,11 @@
 			],
 			"last_seen": {
 				"player_name": "HAMBURBER",
-				"time": 1796059572
+				"time": 1797182806
 			},
 			"proof": [
-				"[auto] automatically marked: Racist | reason: \"someone kill nigger soldier above\""
+				"[auto] automatically marked: Racist | reason: \"someone kill nigger soldier above\"",
+				"[auto] automatically marked: Racist | reason: \"dumb niggas\""
 			],
 			"steamid": "[U:1:380724375]"
 		},
@@ -2061,6 +2075,19 @@
 				"Silent Aim, Crit Bucket & ESP"
 			],
 			"steamid": "[U:1:676358012]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Tyrannous Troy",
+				"time": 1797177808
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:676551351]"
 		},
 		{
 			"attributes": [
@@ -5064,6 +5091,19 @@
 		},
 		{
 			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "KabOoM!?!",
+				"time": 1797170930
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:1276937782]"
+		},
+		{
+			"attributes": [
 				"cheater"
 			],
 			"last_seen": {
@@ -6046,6 +6086,19 @@
 				"cheater"
 			],
 			"last_seen": {
+				"player_name": "blake",
+				"time": 1797168403
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:1626068357]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
 				"player_name": "F\u0e1acker",
 				"time": 1779989319
 			},
@@ -6100,6 +6153,19 @@
 				"time": 1784640641
 			},
 			"steamid": "[U:1:1676664121]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "alot of piss",
+				"time": 1797168127
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:1681255991]"
 		},
 		{
 			"attributes": [
@@ -6369,6 +6435,32 @@
 				"Backtracking & ESP"
 			],
 			"steamid": "[U:1:1798132008]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Zelly",
+				"time": 1797178915
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:1807434017]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "cincoooooo",
+				"time": 1797170293
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:1811113427]"
 		},
 		{
 			"attributes": [
@@ -6886,6 +6978,19 @@
 				"Silent Aim & ESP"
 			],
 			"steamid": "[U:1:1920046142]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Where is He?",
+				"time": 1797168389
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:1922280942]"
 		},
 		{
 			"attributes": [
