@@ -1614,6 +1614,19 @@
 				"racist"
 			],
 			"last_seen": {
+				"player_name": "MohannedHOS",
+				"time": 1797266122
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"team nigga stand up!\""
+			],
+			"steamid": "[U:1:450199695]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
 				"player_name": "GlueSniffer",
 				"time": 1789063664
 			},
@@ -1706,6 +1719,19 @@
 				"[auto] automatically marked: Racist | reason: \"fucking nigger nobody guard the intel\""
 			],
 			"steamid": "[U:1:487915443]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "cavej5153",
+				"time": 1797268232
+			},
+			"proof": [
+				"Silent Aim & ESP"
+			],
+			"steamid": "[U:1:630777153]"
 		},
 		{
 			"attributes": [
@@ -1979,14 +2005,16 @@
 		},
 		{
 			"attributes": [
-				"cheater"
+				"cheater",
+				"racist"
 			],
 			"last_seen": {
-				"player_name": "juga",
-				"time": 1796477835
+				"player_name": "THON",
+				"time": 1797265120
 			},
 			"proof": [
-				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+				"Reason: Listed as a cheater on Vorobey hackerpolice list",
+				"[auto] automatically marked: Racist | reason: \"nigger\""
 			],
 			"steamid": "[U:1:666616956]"
 		},
@@ -7030,6 +7058,19 @@
 				"Crit Bucket"
 			],
 			"steamid": "[U:1:1923859903]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "medic sex",
+				"time": 1797264395
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:1924581317]"
 		},
 		{
 			"attributes": [
