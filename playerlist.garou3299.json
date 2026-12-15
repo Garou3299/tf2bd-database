@@ -4281,11 +4281,12 @@
 				"racist"
 			],
 			"last_seen": {
-				"player_name": "Arthur",
-				"time": 1794072362
+				"player_name": "Are You Falling In Love?",
+				"time": 1797356852
 			},
 			"proof": [
-				"[auto] automatically marked: Racist | reason: \"nigga\""
+				"[auto] automatically marked: Racist | reason: \"nigga\"",
+				"[auto] automatically marked: Racist | reason: \"nigger\""
 			],
 			"steamid": "[U:1:1097348177]"
 		},
@@ -4907,6 +4908,19 @@
 		},
 		{
 			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "U WOT?",
+				"time": 1797349816
+			},
+			"proof": [
+				"Playing together with his friend [U:1:269327660], who was a known cheater on Vorobey hackerpolice list."
+			],
+			"steamid": "[U:1:1224100357]"
+		},
+		{
+			"attributes": [
 				"cheater"
 			],
 			"last_seen": {
@@ -5390,6 +5404,19 @@
 				"[auto] automatically marked: Racist | reason: \"nigger\""
 			],
 			"steamid": "[U:1:1428646251]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Abbie",
+				"time": 1797353676
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:1431566702]"
 		},
 		{
 			"attributes": [
@@ -6174,6 +6201,19 @@
 		},
 		{
 			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "MrDoge",
+				"time": 1797354650
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:1675856764]"
+		},
+		{
+			"attributes": [
 				"cheater"
 			],
 			"last_seen": {
@@ -6318,12 +6358,13 @@
 				"racist"
 			],
 			"last_seen": {
-				"player_name": "maybepurple",
-				"time": 1793451495
+				"player_name": "smoke",
+				"time": 1797350060
 			},
 			"proof": [
 				"[auto] automatically marked: Racist | reason: \"heal pls nigger\"",
-				"[auto] automatically marked: Racist | reason: \"NIGGER\""
+				"[auto] automatically marked: Racist | reason: \"NIGGER\"",
+				"[auto] automatically marked: Racist | reason: \"I will carry nigga\""
 			],
 			"steamid": "[U:1:1717215315]"
 		},
