@@ -1735,6 +1735,19 @@
 		},
 		{
 			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Flabba Babba Wabba Jabba Noonga",
+				"time": 1797445906
+			},
+			"proof": [
+				"ESP & Crit Bucket"
+			],
+			"steamid": "[U:1:631000080]"
+		},
+		{
+			"attributes": [
 				"cheater"
 			],
 			"last_seen": {
@@ -2002,6 +2015,19 @@
 				"Bot Account"
 			],
 			"steamid": "[U:1:662301978]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "...",
+				"time": 1797445619
+			},
+			"proof": [
+				"Reason: Listed as a cheater on Vorobey hackerpolice list"
+			],
+			"steamid": "[U:1:664552516]"
 		},
 		{
 			"attributes": [
@@ -2302,6 +2328,19 @@
 				"Bot Account"
 			],
 			"steamid": "[U:1:703930817]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "you always getting full",
+				"time": 1797441606
+			},
+			"proof": [
+				"Silent Aim & ESP"
+			],
+			"steamid": "[U:1:704121311]"
 		},
 		{
 			"attributes": [
@@ -2764,6 +2803,19 @@
 				"Silent Aim, ESP & Crit Bucket"
 			],
 			"steamid": "[U:1:737226394]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Jarate (lebronjames6810)",
+				"time": 1797444865
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger blu\""
+			],
+			"steamid": "[U:1:738167411]"
 		},
 		{
 			"attributes": [
@@ -5407,14 +5459,16 @@
 		},
 		{
 			"attributes": [
-				"suspicious"
+				"suspicious",
+				"racist"
 			],
 			"last_seen": {
 				"player_name": "Abbie",
-				"time": 1797353676
+				"time": 1797445376
 			},
 			"proof": [
-				"ESP"
+				"ESP",
+				"[auto] automatically marked: Racist | reason: \"nigga blaster\""
 			],
 			"steamid": "[U:1:1431566702]"
 		},
@@ -5717,6 +5771,19 @@
 				"Bot Account"
 			],
 			"steamid": "[U:1:1522929820]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "SHIBAL",
+				"time": 1797438706
+			},
+			"proof": [
+				"Silent Aim & ESP"
+			],
+			"steamid": "[U:1:1524845886]"
 		},
 		{
 			"attributes": [
