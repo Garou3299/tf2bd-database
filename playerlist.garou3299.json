@@ -299,6 +299,19 @@
 				"racist"
 			],
 			"last_seen": {
+				"player_name": "LARA",
+				"time": 1797618685
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"fucking nigger\""
+			],
+			"steamid": "[U:1:117672542]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
 				"player_name": "Kitan",
 				"time": 1787069810
 			},
@@ -1722,6 +1735,19 @@
 		},
 		{
 			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "nexal \u232c",
+				"time": 1797602087
+			},
+			"proof": [
+				"Bot Account"
+			],
+			"steamid": "[U:1:624982785]"
+		},
+		{
+			"attributes": [
 				"suspicious"
 			],
 			"last_seen": {
@@ -2066,6 +2092,19 @@
 				"time": 1794331370
 			},
 			"steamid": "[U:1:671572854]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "mutu_180",
+				"time": 1797612668
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:672357760]"
 		},
 		{
 			"attributes": [
