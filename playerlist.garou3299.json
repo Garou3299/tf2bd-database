@@ -785,6 +785,19 @@
 		},
 		{
 			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "hyak",
+				"time": 1798205576
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:215434897]"
+		},
+		{
+			"attributes": [
 				"cheater"
 			],
 			"last_seen": {
@@ -1465,6 +1478,20 @@
 				"[auto] automatically marked: Racist | reason: \"nigga\""
 			],
 			"steamid": "[U:1:418742667]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Dr. Goon",
+				"time": 1797954725
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"fucking nigger\"",
+				"[auto] automatically marked: Racist | reason: \"ok nigger\""
+			],
+			"steamid": "[U:1:421403666]"
 		},
 		{
 			"attributes": [
@@ -2151,13 +2178,15 @@
 			],
 			"last_seen": {
 				"player_name": "Hxwkyy",
-				"time": 1797784720
+				"time": 1797960404
 			},
 			"proof": [
 				"[auto] automatically marked: Racist | reason: \"nigga u js spam ;(\"",
 				"[auto] automatically marked: Racist | reason: \"comeone niggers\"",
 				"[auto] automatically marked: Racist | reason: \"date a fat nigger\"",
-				"[auto] automatically marked: Racist | reason: \"ns nigga\""
+				"[auto] automatically marked: Racist | reason: \"ns nigga\"",
+				"[auto] automatically marked: Racist | reason: \"fucking nigger\"",
+				"[auto] automatically marked: Racist | reason: \"spy camping retarded nigger\""
 			],
 			"steamid": "[U:1:675880936]"
 		},
@@ -3014,6 +3043,19 @@
 				"Silent Aim"
 			],
 			"steamid": "[U:1:750899816]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "i love your girlfriend",
+				"time": 1798205824
+			},
+			"proof": [
+				"Aimbot & ESP"
+			],
+			"steamid": "[U:1:751864881]"
 		},
 		{
 			"attributes": [
@@ -4181,10 +4223,11 @@
 			],
 			"last_seen": {
 				"player_name": "Testicular Manslaughter",
-				"time": 1790956884
+				"time": 1798216084
 			},
 			"proof": [
-				"[auto] automatically marked: Racist | reason: \"this nigga devil is cheating\""
+				"[auto] automatically marked: Racist | reason: \"this nigga devil is cheating\"",
+				"[auto] automatically marked: Racist | reason: \"riddu is a nigger\""
 			],
 			"steamid": "[U:1:1053888193]"
 		},
@@ -4602,6 +4645,19 @@
 		},
 		{
 			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "76561199084821381",
+				"time": 1798125566
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:1124555653]"
+		},
+		{
+			"attributes": [
 				"racist"
 			],
 			"last_seen": {
@@ -4950,6 +5006,19 @@
 				"[auto] automatically marked: Racist | reason: \"hi NIGGERS\""
 			],
 			"steamid": "[U:1:1191378508]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "HumourousBear",
+				"time": 1798214102
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"yo vacc nigga\""
+			],
+			"steamid": "[U:1:1193271863]"
 		},
 		{
 			"attributes": [
@@ -6001,6 +6070,19 @@
 				"ESP & Crit Bucket"
 			],
 			"steamid": "[U:1:1551115645]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Marineantae",
+				"time": 1798127545
+			},
+			"proof": [
+				"Silent Aim & ESP"
+			],
+			"steamid": "[U:1:1562247898]"
 		},
 		{
 			"attributes": [
