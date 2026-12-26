@@ -524,6 +524,19 @@
 				"racist"
 			],
 			"last_seen": {
+				"player_name": "Dee",
+				"time": 1798300043
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"fuyck off nigger\""
+			],
+			"steamid": "[U:1:162669739]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
 				"player_name": ".",
 				"time": 1784296849
 			},
@@ -782,6 +795,19 @@
 				"[auto] automatically marked: Racist | reason: \"is ginger nigga\""
 			],
 			"steamid": "[U:1:211291497]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "hartphys",
+				"time": 1798304280
+			},
+			"proof": [
+				"Bot Account"
+			],
+			"steamid": "[U:1:212796563]"
 		},
 		{
 			"attributes": [
@@ -1866,6 +1892,19 @@
 				"Silent Aim & ESP"
 			],
 			"steamid": "[U:1:641261025]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "The Bodyshot of '87",
+				"time": 1798303951
+			},
+			"proof": [
+				"Silent Aim & ESP"
+			],
+			"steamid": "[U:1:641431001]"
 		},
 		{
 			"attributes": [
@@ -4100,6 +4139,19 @@
 		},
 		{
 			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "june007",
+				"time": 1798302745
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:1039630562]"
+		},
+		{
+			"attributes": [
 				"cheater"
 			],
 			"last_seen": {
@@ -4290,6 +4342,19 @@
 				"time": 1779988389
 			},
 			"steamid": "[U:1:1067892869]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Bank_Sell",
+				"time": 1798298683
+			},
+			"proof": [
+				"ESP"
+			],
+			"steamid": "[U:1:1068195792]"
 		},
 		{
 			"attributes": [
